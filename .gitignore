@@ -1,0 +1,7 @@
+node_modules/
+__pycache__/
+*.pyc
+temp_audio/
+temp_video/
+.env
+.DS_Store
